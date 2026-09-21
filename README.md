@@ -14,7 +14,7 @@
 
 </div>
 
-## 🐰About Me
+## 🐰 About Me
 
 Hey! I'm Hewen, but you can call me Jess. I'm an M.S. Computer Science student at Northeastern University, graduating **May 2027** and based in Seattle. I'm actively seeking **2027 New Grad Software Engineer opportunities**.
 
@@ -23,7 +23,7 @@ I enjoy building **full-stack applications, distributed systems, and AI-powered 
 Outside of coding: **city walks, cooking, K-pop, and handcrafts.** 
 
 
-## 💻Tech Stack
+## 💻 Tech Stack
 
 ### Languages
 
@@ -77,7 +77,7 @@ Outside of coding: **city walks, cooking, K-pop, and handcrafts.**
 ![Codex](https://img.shields.io/badge/-OpenAI%20Codex-412991?style=for-the-badge\&logo=openai\&logoColor=white)
 
 
-## 📒Featured Projects
+## 📒 Featured Projects
 
 ### Distributed Online Learning Platform
 
@@ -104,11 +104,11 @@ Outside of coding: **city walks, cooking, K-pop, and handcrafts.**
 * Movie search with keyword/tag filters and review CRUD
 * Responsive frontend built with React, Material-UI, and Redux
 
-## 🎓Education
+## 🎓 Education
 
 * M.S. in Computer Science, Northeastern University — Expected May 2027
 
-## 🥕Current Goals
+## 🥕 Current Goals
 
 * Deepening my knowledge of **Distributed Systems & Backend Engineering**
 * Exploring **AI Agents and LLM-powered applications**
